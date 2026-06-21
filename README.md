@@ -29,7 +29,7 @@
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="(https://www.linkedin.com/in/udayreddyvk/)"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
+<a href="https://www.linkedin.com/in/udayreddyvk/"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
 <a href="mailto:udayreddy.vk@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
 <a href="https://github.com/udayreddyvk"><img src="https://skillicons.dev/icons?i=github" /></a>
 </p>
