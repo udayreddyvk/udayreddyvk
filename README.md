@@ -2,9 +2,9 @@
 
 # Hi 👋, I'm Uday Reddy VK
 
-### Java Full Stack Developer | Generative AI Engineer | Backend Engineer
+### Java Full Stack Developer | Backend Engineer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&pause=1000&color=0A66C2&center=true&vCenter=true&width=900&lines=Java+Full+Stack+Developer;Backend+Engineer;Spring+Boot+%7C+Kafka+%7C+React.js;Generative+AI+Developer;Microservices+%7C+Distributed+Systems;AWS+%7C+Docker+%7C+PostgreSQL" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&pause=1000&color=0A66C2&center=true&vCenter=true&width=900&lines=Java+Full+Stack+Developer;Spring+Boot+Developer;Microservices+Developer;Kafka+%7C+React.js+%7C+AWS;Backend+Engineer;Building+Scalable+Enterprise+Applications" />
 
 </div>
 
@@ -12,22 +12,22 @@
 
 # 🚀 About Me
 
-💼 Java Full Stack Developer with **4+ years** of experience in building enterprise-grade banking and payment applications.
+🔹 Java Full Stack Developer with **4+ years** of experience in designing and developing enterprise-grade applications.
 
-⚡ Experienced in designing scalable **Microservices**, **REST APIs**, and **Event-Driven Systems** using **Spring Boot** and **Apache Kafka**.
+🔹 Expertise in **Spring Boot, Microservices, REST APIs, Apache Kafka, React.js, PostgreSQL, Redis, and AWS**.
 
-☁️ Hands-on experience with **AWS**, **Docker**, **CI/CD**, and cloud-native application deployment.
+🔹 Experienced in building high-performance **banking and payment processing systems** using event-driven architecture.
 
-🤖 Passionate about **Generative AI**, building **LLM Applications**, **RAG Pipelines**, **AI Agents**, and intelligent automation.
+🔹 Skilled in developing scalable backend services, integrating frontend applications, and optimizing distributed systems.
 
-💡 Strong background in backend development, distributed systems, performance optimization, and production support.
+🔹 Passionate about writing clean, maintainable, and production-ready code.
 
 ---
 
 # 🌐 Connect With Me
 
 <p align="left">
-<a href="https://www.linkedin.com/in/udayreddyvk/" target="_blank">
+<a href="https://www.linkedin.com/in/udayreddyvk/">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
@@ -47,17 +47,17 @@
 ## 👨‍💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,python,html,css,js" />
+<img src="https://skillicons.dev/icons?i=java,html,css,js" />
 </p>
 
-Java • Python • JavaScript • HTML5 • CSS3
+Java • JavaScript • HTML5 • CSS3
 
 ---
 
-## ⚙️ Backend Development
+## ⚙️ Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=spring,fastapi" />
+<img src="https://skillicons.dev/icons?i=spring" />
 </p>
 
 Spring Boot • Spring MVC • Hibernate • JPA • REST APIs • Microservices
@@ -70,11 +70,21 @@ Spring Boot • Spring MVC • Hibernate • JPA • REST APIs • Microservices
 <img src="https://skillicons.dev/icons?i=react" />
 </p>
 
-React.js • Responsive UI • Component-Based Development
+React.js • Responsive UI • Component-Based Architecture
 
 ---
 
-## 📦 Databases & Caching
+## 📦 Messaging
+
+<p>
+<img src="https://skillicons.dev/icons?i=kafka" />
+</p>
+
+Apache Kafka • Event-Driven Architecture • Distributed Systems
+
+---
+
+## 🗄️ Databases
 
 <p>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
@@ -84,69 +94,45 @@ PostgreSQL • MySQL • Redis
 
 ---
 
-## ⚡ Event Streaming
-
-<p>
-
-Apache Kafka • Event-Driven Architecture • Distributed Systems • Messaging
-
-</p>
-
----
-
-## 🤖 Generative AI
-
-<p>
-<img src="https://skillicons.dev/icons?i=python" />
-</p>
-
-LLMs • Prompt Engineering • RAG • MCP • AI Agents • OpenRouter API • Autonomous Multi-Agent Systems
-
----
-
 ## ☁️ Cloud & DevOps
 
 <p>
 <img src="https://skillicons.dev/icons?i=aws,docker,jenkins,git,github" />
 </p>
 
-AWS (EC2, RDS) • Docker • Jenkins • CI/CD • Git • GitHub
+AWS EC2 • AWS RDS • Docker • Jenkins • CI/CD • Git • GitHub
 
 ---
 
-# 🛠️ Tools & Technologies
+# 🛠 Core Expertise
+
+✔ Java
 
 ✔ Spring Boot
 
-✔ Kafka
+✔ Microservices
+
+✔ REST APIs
+
+✔ Apache Kafka
+
+✔ React.js
 
 ✔ PostgreSQL
 
 ✔ Redis
 
-✔ React.js
+✔ AWS
 
 ✔ Docker
 
-✔ AWS
-
 ✔ Jenkins
-
-✔ REST APIs
 
 ✔ OAuth2 / JWT
 
-✔ Microservices
-
-✔ Distributed Systems
-
 ✔ Event-Driven Architecture
 
-✔ LLM Applications
-
-✔ RAG Pipelines
-
-✔ AI Agents
+✔ Distributed Systems
 
 ---
 
@@ -168,65 +154,24 @@ AWS (EC2, RDS) • Docker • Jenkins • CI/CD • Git • GitHub
 
 ---
 
-# 🚀 Current Focus
+# 🚀 Currently Exploring
 
-✅ Building High-Performance Java Microservices
+Although my primary expertise is Java Full Stack Development, I also enjoy exploring modern AI technologies and building intelligent applications.
 
-✅ Kafka-Based Distributed Systems
+### Generative AI
 
-✅ Enterprise Banking & Payment Platforms
-
-✅ Generative AI Applications
-
-✅ AI Agents & Multi-Agent Workflows
-
-✅ RAG Pipelines & LLM Integrations
-
----
-
-# 💼 Professional Experience
-
-🏦 **Cognizant**
-
-Client: Citizens Bank (Commercial Banking)
-
-- Payment Processing Systems
-- Kafka Event Streaming
-- Spring Boot Microservices
-- React.js Dashboards
-- AWS Deployment
-- Performance Optimization
-
----
-
-🏦 **CGI**
-
-Client: Deutsche Bank
-
-- Trade Lifecycle Applications
-- Banking Microservices
-- Kafka Messaging
-- Redis Caching
-- OAuth2 / JWT Security
-- Production Support
-
----
-
-# 🎯 Interests
-
-- Backend Engineering
-- System Design
-- Distributed Systems
-- Cloud Computing
-- Generative AI
-- Open Source
-- Artificial Intelligence
-- Enterprise Software
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI Agents
+- Prompt Engineering
+- Model Context Protocol (MCP)
+- OpenRouter API
+- Multi-Agent Systems
 
 ---
 
 <div align="center">
 
-### 💡 *"Building Scalable Enterprise Software with Java while Shaping the Future with Generative AI."*
+### 💡 *"Passionate about building scalable Java applications and continuously exploring the future of Generative AI."*
 
 </div>
