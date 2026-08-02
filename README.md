@@ -1,110 +1,232 @@
 <div align="center">
 
-# Hi 👋, I'm Uday Reddy, VK
+# Hi 👋, I'm Uday Reddy VK
 
-### Generative AI Engineer | Machine Learning Engineer | Full Stack Developer
+### Java Full Stack Developer | Generative AI Engineer | Backend Engineer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&pause=1000&color=0A66C2&center=true&vCenter=true&width=800&lines=Generative+AI+Engineer;Machine+Learning+Engineer;LLM+Application+Developer;RAG+%26+AI+Agent+Developer;Python+%7C+FastAPI+%7C+Azure+AI+%7C+AWS+Bedrock" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&pause=1000&color=0A66C2&center=true&vCenter=true&width=900&lines=Java+Full+Stack+Developer;Backend+Engineer;Spring+Boot+%7C+Kafka+%7C+React.js;Generative+AI+Developer;Microservices+%7C+Distributed+Systems;AWS+%7C+Docker+%7C+PostgreSQL" />
 
 </div>
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
-🔹 Generative AI & Software Developer with 3.8 years of experience
+💼 Java Full Stack Developer with **4+ years** of experience in building enterprise-grade banking and payment applications.
 
-🔹 Building Enterprise AI Applications using LLMs
+⚡ Experienced in designing scalable **Microservices**, **REST APIs**, and **Event-Driven Systems** using **Spring Boot** and **Apache Kafka**.
 
-🔹 Expertise in RAG Pipelines, AI Agents & Semantic Search
+☁️ Hands-on experience with **AWS**, **Docker**, **CI/CD**, and cloud-native application deployment.
 
-🔹 Developing scalable Microservices using Python & FastAPI
+🤖 Passionate about **Generative AI**, building **LLM Applications**, **RAG Pipelines**, **AI Agents**, and intelligent automation.
 
-🔹 Deploying AI Solutions on Azure AI and AWS Bedrock
-
-🔹 Passionate about AI Automation and Intelligent Systems
+💡 Strong background in backend development, distributed systems, performance optimization, and production support.
 
 ---
 
-## 🌐 Connect With Me
+# 🌐 Connect With Me
 
 <p align="left">
-<a href="https://www.linkedin.com/in/udayreddyvk/"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
-<a href="mailto:udayreddy.vk@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
-<a href="https://github.com/udayreddyvk"><img src="https://skillicons.dev/icons?i=github" /></a>
+<a href="https://www.linkedin.com/in/udayreddyvk/" target="_blank">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+<a href="mailto:udayreddy.vk@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" />
+</a>
+
+<a href="https://github.com/udayreddyvk">
+<img src="https://skillicons.dev/icons?i=github" />
+</a>
 </p>
 
 ---
 
-## 🧠 Generative AI & Machine Learning
+# 💻 Tech Stack
+
+## 👨‍💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
+<img src="https://skillicons.dev/icons?i=java,python,html,css,js" />
 </p>
 
-LangChain • LlamaIndex • LangGraph • CrewAI • RAG • LLMs • Prompt Engineering • AI Agents • Vector Databases
+Java • Python • JavaScript • HTML5 • CSS3
 
 ---
 
-## 💻 Backend & APIs
+## ⚙️ Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,spring,fastapi" />
+<img src="https://skillicons.dev/icons?i=spring,fastapi" />
 </p>
 
-FastAPI • Spring Boot • REST APIs • Microservices • SQL
+Spring Boot • Spring MVC • Hibernate • JPA • REST APIs • Microservices
+
+---
+
+## 🎨 Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react" />
+</p>
+
+React.js • Responsive UI • Component-Based Development
+
+---
+
+## 📦 Databases & Caching
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
+</p>
+
+PostgreSQL • MySQL • Redis
+
+---
+
+## ⚡ Event Streaming
+
+<p>
+
+Apache Kafka • Event-Driven Architecture • Distributed Systems • Messaging
+
+</p>
+
+---
+
+## 🤖 Generative AI
+
+<p>
+<img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+LLMs • Prompt Engineering • RAG • MCP • AI Agents • OpenRouter API • Autonomous Multi-Agent Systems
 
 ---
 
 ## ☁️ Cloud & DevOps
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,git,github" />
+<img src="https://skillicons.dev/icons?i=aws,docker,jenkins,git,github" />
 </p>
 
-Azure OpenAI • Azure AI Services • AWS Bedrock • Docker • Kubernetes • CI/CD
+AWS (EC2, RDS) • Docker • Jenkins • CI/CD • Git • GitHub
 
 ---
 
-## 🗄️ Databases
+# 🛠️ Tools & Technologies
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql" />
-</p>
+✔ Spring Boot
 
-PostgreSQL • ChromaDB • FAISS • Pinecone
+✔ Kafka
+
+✔ PostgreSQL
+
+✔ Redis
+
+✔ React.js
+
+✔ Docker
+
+✔ AWS
+
+✔ Jenkins
+
+✔ REST APIs
+
+✔ OAuth2 / JWT
+
+✔ Microservices
+
+✔ Distributed Systems
+
+✔ Event-Driven Architecture
+
+✔ LLM Applications
+
+✔ RAG Pipelines
+
+✔ AI Agents
 
 ---
 
-## 📊 GitHub Analytics
+# 📊 GitHub Analytics
 
 <p align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=kandakatlasaikiran&show_icons=true&theme=default"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kandakatlasaikiran&layout=compact"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=udayreddyvk&show_icons=true&theme=tokyonight"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=udayreddyvk&layout=compact&theme=tokyonight"/>
 </p>
 
 ---
 
-## 🔥 Contribution Streak
+# 🔥 GitHub Streak
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kandakatlasaikiran" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=udayreddyvk&theme=tokyonight"/>
 </p>
 
 ---
 
-## 🎯 Current Focus
+# 🚀 Current Focus
 
-✔ Enterprise RAG Applications
+✅ Building High-Performance Java Microservices
 
-✔ Multi-Agent Systems with CrewAI
+✅ Kafka-Based Distributed Systems
 
-✔ LLM Fine-Tuning & Evaluation
+✅ Enterprise Banking & Payment Platforms
 
-✔ AI Observability & Monitoring
+✅ Generative AI Applications
 
-✔ Production-Ready Gen AI Solutions
+✅ AI Agents & Multi-Agent Workflows
+
+✅ RAG Pipelines & LLM Integrations
 
 ---
 
-### 💡 "Transforming Business Problems into Intelligent AI Solutions"
+# 💼 Professional Experience
+
+🏦 **Cognizant**
+
+Client: Citizens Bank (Commercial Banking)
+
+- Payment Processing Systems
+- Kafka Event Streaming
+- Spring Boot Microservices
+- React.js Dashboards
+- AWS Deployment
+- Performance Optimization
+
+---
+
+🏦 **CGI**
+
+Client: Deutsche Bank
+
+- Trade Lifecycle Applications
+- Banking Microservices
+- Kafka Messaging
+- Redis Caching
+- OAuth2 / JWT Security
+- Production Support
+
+---
+
+# 🎯 Interests
+
+- Backend Engineering
+- System Design
+- Distributed Systems
+- Cloud Computing
+- Generative AI
+- Open Source
+- Artificial Intelligence
+- Enterprise Software
+
+---
+
+<div align="center">
+
+### 💡 *"Building Scalable Enterprise Software with Java while Shaping the Future with Generative AI."*
+
+</div>
