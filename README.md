@@ -136,23 +136,7 @@ AWS EC2 • AWS RDS • Docker • Jenkins • CI/CD • Git • GitHub
 
 ---
 
-# 📊 GitHub Analytics
 
-<p align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=udayreddyvk&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=udayreddyvk&layout=compact&theme=tokyonight"/>
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=udayreddyvk&theme=tokyonight"/>
-</p>
-
----
 
 # 🚀 Currently Exploring
 
